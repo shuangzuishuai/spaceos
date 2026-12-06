@@ -1,6 +1,6 @@
 {
-  "versionName": "1.4",
-  "versionCode": 5,
-  "url": "https://github.com/shuangzuishuai/spaceos/releases/download/v1.4/SpaceOS.apk",
-  "notes": "桌面外壳、真实天气、系统更新"
+  "versionName": "1.5",
+  "versionCode": 6,
+  "url": "https://github.com/shuangzuishuai/spaceos/releases/download/v1.5/SpaceOS.apk",
+  "notes": "修复系统更新：自动补全 https 前缀、多镜像重试、错误原因可见"
 }
